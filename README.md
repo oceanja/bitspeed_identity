@@ -4,7 +4,7 @@ A Node.js/TypeScript REST API that resolves customer identity across multiple pu
 
 ## 🚀 Live Endpoint
 
-> **`POST https://your-app.onrender.com/identify`**
+> **`POST https://bitespeed-identity-ji52.onrender.com/identify`**
 > *(Update this URL after deployment)*
 
 ---
