@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: bitespeed-identity
+    env: node
+    region: oregon
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: DATABASE_URL
+        fromDatabase:
+          name: bitespeed-db
+          property: connectionString
+      - key: NODE_ENV
+        value: production
+
+databases:
+  - name: bitespeed-db
+    databaseName: bitespeed
+    plan: free
